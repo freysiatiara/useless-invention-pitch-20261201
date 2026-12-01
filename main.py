@@ -8,7 +8,7 @@ import os
 
 PITCH = (
     "Investors, meet the SockDryer 3000: it dries your socks by wearing "
-    "them itself, then charges you rent."
+    "them itself, then bills you rent for damp socks."
 )
 
 
