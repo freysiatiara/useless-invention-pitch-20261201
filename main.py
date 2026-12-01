@@ -25,6 +25,10 @@ def resolve_output_path() -> str:
 
 
 def main() -> None:
+    if not PITCH or not PITCH.strip():
+        raise ValueError("pitch text must not be empty")
+    if len(PITCH) > 200:
+        raise ValueError("pitch text must be at most 200 characters")
     path = resolve_output_path()
     directory = os.path.dirname(path)
     if directory:
